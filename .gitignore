@@ -1,0 +1,28 @@
+# Allowlist: ignore everything at the top level, then re-include only mod content.
+/*
+
+!/.gitignore
+!/README.md
+
+# Plugins
+!/*.esp
+!/*.esm
+!/*.esl
+
+# Asset folders the game loads
+!/meshes/
+!/textures/
+!/scripts/
+!/sound/
+!/interface/
+!/seq/
+
+# Never track, even inside allowed folders
+backup/
+*.bak
+*.tmp
+*.md
+!/README.md
+CLAUDE.md
+.claude/
+meta.ini
